@@ -1,0 +1,1 @@
+The current Firebase setup allows read and write and has no security implementation. It is simply one page with a button that says send data. When the button is clicked, the name John Doe and the age 30 is sent to the database. Next steps are UI and login setup.
